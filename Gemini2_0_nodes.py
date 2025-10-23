@@ -18,7 +18,7 @@ class GeminiImageGenerator:
             "required": {
                 "prompt": ("STRING", {"multiline": True}),
                 "api_key": ("STRING", {"default": "", "multiline": False}),
-                "model": (["models/gemini-2.5-flash-image"], {"default": "gemini-2.5-flash-image"}),
+                "model": (["models/gemini-2.5-flash-image"], {"default": "models/gemini-2.5-flash-image"}),
                 "aspect_ratio": ([
                     "Free (自由比例)",
                     "Landscape (横屏)",
